@@ -1,5 +1,6 @@
 import type { People } from '@/data/peoples'
 import { Emblem, StoryFooter, StoryNavigation } from '@/components/exhibition'
+import { MaterialScene } from '@/components/material-scene'
 
 export function PeopleStory({ person, people }: { person: People; people: People[] }) {
   return <main className="story-page">
@@ -28,7 +29,7 @@ export function PeopleStory({ person, people }: { person: People; people: People
 
     <section className="story-band culture-band">
       <div className="culture-inner"><p className="eyebrow">03 / МАТЕРІАЛЬНИЙ СВІТ</p><h2>Культура,<br />ремесла і віра</h2><div className="culture-grid"><article><span>01</span><h3>Образи й знаки</h3><p>{person.culture}</p></article><article><span>02</span><h3>Майстерність</h3><p>{person.crafts}</p></article><article><span>03</span><h3>Світогляд</h3><p>{person.spirituality}</p></article></div>
-        <div className="silhouette-scene" aria-hidden="true"><div className="scene-sun"/><div className="scene-hill scene-hill-back"/><div className="scene-hill scene-hill-front"/><div className="scene-artifact"><Emblem type={person.emblem} /></div><div className="scene-person scene-person-one"/><div className="scene-person scene-person-two"/><span className="scene-line scene-line-one"/><span className="scene-line scene-line-two"/></div>
+        <div className="silhouette-scene" aria-hidden="true"><MaterialScene slug={person.slug} /></div>
       </div><span className="section-number section-number-dark">03</span>
     </section>
 
