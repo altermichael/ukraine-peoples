@@ -176,7 +176,7 @@ export function ExhibitionHome({ people }: { people: People[] }) {
         <div className="title-lockup"><MuseumMark className="museum-mark" /><h1>НАРОДИ<br />УКРАЇНИ.<br />КРІЗЬ<br />ТИСЯЧОЛІТТЯ</h1></div>
         <p className="home-intro">Відкрийте цивілізації, кочові імперії та корінні народи України. Досліджуйте їхній побут, мистецтво й світогляд — крізь тисячоліття спільної історії.</p>
         <p className="frost-plaque home-plaque">Обирайте народ і досліджуйте його спадщину!</p>
-        <div className="home-index">© 2026 Альтер Михайло<span>•</span>CS-23</div>
+        <div className="home-index">© 2026 Альтер Михайло / Альтер Яків<span>•</span>CS-23</div>
       </div>
       <div className="wheel-column"><PetalWheel people={people} active={active} setActive={setActive} /></div>
       <span className="home-coordinate coordinate-one">48° 22′ N</span><span className="home-coordinate coordinate-two">31° 10′ E</span>
