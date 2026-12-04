@@ -9,8 +9,6 @@ const geistMono = Geist_Mono({ subsets: ['latin', 'cyrillic'], variable: '--font
 export const metadata: Metadata = {
   title: 'НАРОДИ УКРАЇНИ. КРІЗЬ ТИСЯЧОЛІТТЯ',
   description: 'Інтерактивна культурна виставка про народи, цивілізації та спадщину України.',
-  generator: 'v0.app',
-  icons: { icon: '/icon.svg', apple: '/apple-icon.png' },
 }
 
 export const viewport: Viewport = {
