@@ -139,7 +139,16 @@ function PetalWheel({ people, active, setActive }: { people: People[]; active: s
       <svg className="mandala-lines" viewBox="0 0 100 100" aria-hidden="true">
         {positions.map((p, i) => (
           <g key={i} className={`petal ${active === people[i].slug ? 'petal-active' : ''}`}>
-            <path d={`M50 50 Q ${50 + (p.x - 50) * .44} ${50 + (p.y - 50) * .44} ${p.x} ${p.y}`} />
+            <g transform={`rotate(${i * 45} 50 50)`}>
+              <path
+                className="petal-ribbon"
+                d="M47.7 35 C 46.2 27, 49.4 20, 47.6 13 C 46.7 9, 47.3 6, 48.0 4 L 52.0 4 C 52.7 6, 53.3 9, 52.4 13 C 50.6 20, 53.8 27, 52.3 35 Z"
+              />
+              <path
+                className="petal-wave"
+                d="M47.7 35 C 46.2 27, 49.4 20, 47.6 13 C 46.7 9, 47.3 6, 48.0 4 M52.3 35 C 53.8 27, 50.6 20, 52.4 13 C 53.3 9, 52.7 6, 52.0 4"
+              />
+            </g>
             <circle cx={p.x} cy={p.y} r="16.5" />
           </g>
         ))}
